@@ -1,0 +1,24 @@
+body{
+    justify-content: center;
+    background-color: #dce9f0;
+    align-items: center;
+    display: flex;
+    padding: 2rem;
+    font-size: 16px;
+    font-family: [Karla];
+    border-radius: 12px;
+}
+button{
+    width: 100%;
+      padding: 0.85rem;
+      background: #b5d333;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: bold;
+      margin-bottom: 1.5rem;
+}
+ul{
+      list-style: none; padding: 0; 
+}
