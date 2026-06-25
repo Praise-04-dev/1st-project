@@ -1,7 +1,8 @@
 body{
     justify-content: center;
-    background-color: #dce9f0;
     align-items: center;
+    background-color: #dce9f0;
+    
     display: flex;
     padding: 2rem;
     font-size: 16px;
@@ -21,4 +22,22 @@ button{
 }
 ul{
       list-style: none; padding: 0; 
+}
+.text-center{
+    text-align: center;
+}
+.center-horizontal{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+.center-vertical{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.center-both{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
